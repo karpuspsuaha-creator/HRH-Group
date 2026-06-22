@@ -1,0 +1,97 @@
+[
+  { 
+    "id": 1, 
+    "title": "Mine Plan Engineer", 
+    "division": "site", 
+    "type": "Full-Time", 
+    "location": "Konawe Site",
+    "desc": [
+      "Membuat desain tambang harian, mingguan, dan bulanan menggunakan software pertambangan.",
+      "Menghitung volume overburden (OB) dan estimasi tonase cadangan batuan/nikel.",
+      "Melakukan rekonsiliasi rencana tambang dengan pencapaian aktual di lapangan.",
+      "Memastikan operasional pit berjalan sesuai kaidah teknik pertambangan yang baik."
+    ],
+    "req": [
+      "Minimal Lulusan S1 Teknik Pertambangan / Geologi.",
+      "Pengalaman minimal 3 tahun di posisi yang sama (diutamakan komoditas Nikel).",
+      "Menguasai Software tambang (Surpac / Minescape / Vulcan).",
+      "Memiliki sertifikat POP (Pengawas Operasional Pertama) menjadi nilai tambah."
+    ]
+  },
+  { 
+    "id": 2, 
+    "title": "Smelter Shift Supervisor", 
+    "division": "site", 
+    "type": "Full-Time (Rotational)", 
+    "location": "Morowali Plant",
+    "desc": [
+      "Mengawasi proses produksi peleburan nikel pada shift yang berjalan agar target terpenuhi.",
+      "Memastikan kepatuhan seluruh kru terhadap SOP produksi dan instruksi kerja kerja.",
+      "Menangani kendala teknis operasional tanur (furnace) secara cepat dan aman.",
+      "Membuat laporan berkala performa produksi shift kepada Plant Manager."
+    ],
+    "req": [
+      "Minimal D3/S1 Teknik Metalurgi / Teknik Kimia / Teknik Mesin.",
+      "Pengalaman minimal 4 tahun di lingkungan pyrometallurgy / RKEF Smelter.",
+      "Memiliki jiwa kepemimpinan yang kuat dan komunikasi interpersonal yang baik.",
+      "Bersedia bekerja dengan sistem roster / rotasi shift di lapangan."
+    ]
+  },
+  { 
+    "id": 3, 
+    "title": "HSE Specialist (K3 Tambang)", 
+    "division": "site", 
+    "type": "Full-Time", 
+    "location": "Halmahera Site",
+    "desc": [
+      "Melakukan inspeksi keselamatan kerja rutin di seluruh area operasional tambang.",
+      "Mengidentifikasi potensi bahaya (HAZOPS) dan merancang mitigasi risikonya.",
+      "Memimpin investigasi jika terjadi insiden kecelakaan kerja dan membuat corrective action.",
+      "Menyelenggarakan safety tools meeting, induction, dan pelatihan K3 bagi pekerja baru."
+    ],
+    "req": [
+      "S1 Kesehatan Masyarakat / Teknik Lingkungan / Umum.",
+      "Memiliki sertifikasi Ahli K3 Umum atau AK3 Pertambangan yang aktif.",
+      "Memahami regulasi SMKP (Sistem Manajemen Keselamatan Pertambangan) ESDM.",
+      "Pengalaman minimal 3 tahun di site pertambangan open pit."
+    ]
+  },
+  { 
+    "id": 4, 
+    "title": "Mechanical Piping Designer (EPC)", 
+    "division": "eng", 
+    "type": "Full-Time", 
+    "location": "Jakarta HQ",
+    "desc": [
+      "Merancang plot plan, equipment layout, dan piping arrangement berdasarkan P&ID.",
+      "Melakukan pemodelan 3D piping system beserta penopangnya (pipe supports).",
+      "Menghasilkan dokumen teknis Isometrics, MTO (Material Take-Off), dan Piping GA Drawing.",
+      "Berkoordinasi aktif dengan disiplin Sipil, Proses, dan Instrumen selama fase rekayasa."
+    ],
+    "req": [
+      "Minimal D3/S1 Teknik Mesin atau jurusan rekayasa yang relevan.",
+      "Mahir menggunakan software CAD 3D (AutoCAD Plant 3D / PDMS / SP3D).",
+      "Memahami standar pemipaan internasional seperti ASME B31.3 dan API.",
+      "Pengalaman kerja minimal 3 tahun di lingkup proyek EPC industri hilir atau migas."
+    ]
+  },
+  { 
+    "id": 5, 
+    "title": "Procurement Specialist (Global Sourcing)", 
+    "division": "eng", 
+    "type": "Full-Time", 
+    "location": "Jakarta HQ",
+    "desc": [
+      "Menangani pengadaan internasional untuk material kritikal, spareparts mesin berat, dan material proyek EPC.",
+      "Melakukan negosiasi kontrak komersial, harga, dan term pembayaran (Incoterms) dengan vendor global.",
+      "Memantau seluruh alur pengiriman logistik internasional dan proses kustomisasi bea cukai.",
+      "Mengevaluasi kinerja berkala vendor berdasarkan ketepatan waktu serta kualitas material."
+    ],
+    "req": [
+      "Lulusan S1 Manajemen Logistik / Teknik / Bisnis.",
+      "Wajib menguasai Bahasa Inggris aktif (kemampuan negosiasi bisnis internasional).",
+      "Memahami regulasi impor barang komoditas dan aplikasi dokumen L/C, BL, serta Custom Clearance.",
+      "Pengalaman minimal 3-4 tahun di bidang supply chain / global sourcing industri tambang atau konstruksi berat."
+    ]
+  }
+]
